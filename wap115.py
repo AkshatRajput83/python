@@ -1,0 +1,8 @@
+a = input("Source file:")
+b = input("Destination file:")
+f1 = open(a, "r")
+f2 = open(b, "w")
+f2.write(f1.read())
+f1.close()
+f2.close()
+print("Copied Successfuly:")
